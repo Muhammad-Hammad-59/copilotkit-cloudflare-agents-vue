@@ -1,0 +1,71 @@
+{
+ "root": "vue/cloudflare-agents",
+ "savedAt": "2026-12-27",
+ "pages": {
+  "/vue/cloudflare-agents/telemetry": [],
+  "/vue/cloudflare-agents/webmcp": [
+   "/vue/cloudflare-agents/frontend-tools"
+  ],
+  "/vue/cloudflare-agents/multi-agent/subagents": [
+   "/vue/cloudflare-agents/shared-state",
+   "/vue/cloudflare-agents/shared-state/streaming"
+  ],
+  "/vue/cloudflare-agents/build-with-agents": [],
+  "/vue/cloudflare-agents": [
+   "/vue/cloudflare-agents/backend/copilot-runtime",
+   "/vue/cloudflare-agents/inspector"
+  ],
+  "/vue/cloudflare-agents/community-frameworks": [],
+  "/vue/cloudflare-agents/prebuilt-components": [],
+  "/vue/cloudflare-agents/custom-look-and-feel/headless-ui": [],
+  "/vue/cloudflare-agents/custom-look-and-feel/slots": [],
+  "/vue/cloudflare-agents/frontend-tools": [],
+  "/vue/cloudflare-agents/prebuilt-components/copilot-threads-drawer": [],
+  "/vue/cloudflare-agents/headless-threads": [
+   "/vue/cloudflare-agents/intelligence/quickstart",
+   "/vue/cloudflare-agents/intelligence/self-hosting",
+   "/vue/cloudflare-agents/intelligence/threads-explained",
+   "/vue/cloudflare-agents/threads-import"
+  ],
+  "/vue/cloudflare-agents/generative-ui/tool-based": [],
+  "/vue/cloudflare-agents/generative-ui/tool-rendering": [],
+  "/vue/cloudflare-agents/generative-ui/state-rendering": [],
+  "/vue/cloudflare-agents/generative-ui/mcp-apps": [],
+  "/vue/cloudflare-agents/shared-state": [],
+  "/vue/cloudflare-agents/shared-state/rendering-in-app": [],
+  "/vue/cloudflare-agents/shared-state/agent-readonly": [],
+  "/vue/cloudflare-agents/shared-state/streaming": [],
+  "/vue/cloudflare-agents/human-in-the-loop/useInterrupt": [
+   "/vue/cloudflare-agents/human-in-the-loop"
+  ],
+  "/vue/cloudflare-agents/human-in-the-loop": [],
+  "/vue/cloudflare-agents/human-in-the-loop/headless": [
+   "/vue/cloudflare-agents/human-in-the-loop/useInterrupt"
+  ],
+  "/vue/cloudflare-agents/human-in-the-loop/governed-actions": [],
+  "/vue/cloudflare-agents/inspector": [
+   "/vue/cloudflare-agents/AG-UI-Streams",
+   "/vue/cloudflare-agents/agent-config",
+   "/vue/cloudflare-agents/agentic-protocols/ag-ui",
+   "/vue/cloudflare-agents/backend/copilot-runtime",
+   "/vue/cloudflare-agents/backend/runtime-endpoints",
+   "/vue/cloudflare-agents/frontend-tools",
+   "/vue/cloudflare-agents/headless-threads",
+   "/vue/cloudflare-agents/intelligence/learned-skills",
+   "/vue/cloudflare-agents/intelligence/overview",
+   "/vue/cloudflare-agents/intelligence/quickstart",
+   "/vue/cloudflare-agents/learning",
+   "/vue/cloudflare-agents/quickstart",
+   "/vue/cloudflare-agents/shared-state",
+   "/vue/cloudflare-agents/shared-state/agent-readonly",
+   "/vue/cloudflare-agents/troubleshooting/debug-mode",
+   "/vue/cloudflare-agents/vs-code-extension"
+  ],
+  "/vue/cloudflare-agents/agent-config": [
+   "/vue/cloudflare-agents/shared-state"
+  ],
+  "/vue/cloudflare-agents/vs-code-extension": [
+   "/vue/cloudflare-agents/troubleshooting/event-inspector"
+  ]
+ }
+}

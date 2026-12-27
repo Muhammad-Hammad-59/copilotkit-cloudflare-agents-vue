@@ -1,0 +1,21 @@
+{
+  "name": "agent",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --port 8691 --inspector-port 8692 --show-interactive-dev-session=false"
+  },
+  "dependencies": {
+    "@ag-ui/a2ui-toolkit": "^0.0.5",
+    "@ag-ui/client": "^1.0.8",
+    "@ag-ui/cloudflare-agents": "^0.2.2",
+    "@ai-sdk/openai": "^4.0.145",
+    "agents": "^0.38.1",
+    "ai": "^7.1.21",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

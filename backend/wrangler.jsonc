@@ -1,0 +1,16 @@
+{
+  "name": "agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": {
+    "bindings": [
+      { "name": "Assistant", "class_name": "Assistant" },
+      // ADDED: the guide pages' agents (src/agent/agents.ts)
+      { "name": "Showcase", "class_name": "Showcase" },
+      { "name": "Interrupt", "class_name": "Interrupt" }
+    ]
+  },
+  // CHANGED: the doc's migration lists only "Assistant"
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Assistant", "Showcase", "Interrupt"] }]
+}
