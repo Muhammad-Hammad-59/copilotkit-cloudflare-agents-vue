@@ -10,7 +10,7 @@ try {
   process.loadEnvFile(".env.intelligence"); // ADDED: local key file (gitignored); CI passes the env var
 } catch {}
 
-const WORKER = process.env.WORKER_URL ?? "http://localhost:8691"; // CHANGED: doc port 8000 -> 8691
+const WORKER = process.env.WORKER_URL ?? "http://localhost:8830"; // CHANGED: doc port 8000 -> 8830
 // backend/src/index.ts, the Cloudflare quickstart's agent
 const assistant = () => new HttpAgent({ url: `${WORKER}/agents/assistant` });
 // backend/src/agent/agents.ts, the agents the guide pages quote

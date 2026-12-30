@@ -88,11 +88,11 @@ export const PROJECT: ProjectConfig = {
   docBaseUrl: 'https://docs.copilotkit.ai/vue/cloudflare-agents',
 
   frontendUrl: process.env.FRONTEND_URL || 'http://localhost:5250',
-  backendUrl: process.env.BACKEND_URL || 'http://localhost:8691',
+  backendUrl: process.env.BACKEND_URL || 'http://localhost:8830',
   backendHealthPath: '/health',
 
   frontendStartCmd: './start-all.sh   (Vite on 5250, runtime server.cloudflare.ts on 8690)',
-  backendStartCmd: './start-all.sh   (the Worker, wrangler dev, on 8691)',
+  backendStartCmd: './start-all.sh   (the Worker, wrangler dev, on 8830)',
 
   demoSuffix: '',
 

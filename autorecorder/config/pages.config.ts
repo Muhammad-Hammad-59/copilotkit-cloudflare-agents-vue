@@ -3,7 +3,7 @@
  * numbered. docUrl, demoUrl and the filename are derived from project.config.ts.
  * One Vite app (5250), one root per route (my-copilot-app/src/App.vue). Quickstart: its own server.ts verbatim
  * (BuiltInAgent, 8695). Other pages: my-copilot-app/server.cloudflare.ts (8690), HttpAgents to the Cloudflare
- * Worker in backend/ (`wrangler dev`, 8691).
+ * Worker in backend/ (`wrangler dev`, 8830).
  * Pages are grouped in pages-chat.ts, pages-genui.ts and pages-interact.ts (id = assignment.json pages[].id,
  * route = App.vue route).
  */

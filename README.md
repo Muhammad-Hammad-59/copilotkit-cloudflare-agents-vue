@@ -5,7 +5,7 @@ QA harness for https://docs.copilotkit.ai/vue/cloudflare-agents. Every reachable
 ## Layout
 
 ```
-backend/         the Cloudflare Worker (Agents SDK + @ag-ui/cloudflare-agents), `wrangler dev` on 8691, no Cloudflare account needed
+backend/         the Cloudflare Worker (Agents SDK + @ag-ui/cloudflare-agents), `wrangler dev` on 8830, no Cloudflare account needed
 my-copilot-app/  Vite app (5250), one root per doc page (src/App.vue routes by path, src/pages/<Page>App.vue);
                  runtime server.cloudflare.ts (8690, one CopilotRuntime per path prefix); the quickstart's own server.ts (8695)
 autorecorder/    clip recorder (config/pages*.ts, actions/); films only ✅ pages

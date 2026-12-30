@@ -21,9 +21,9 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 - Ports (never 3000 / 8000):
   - **5250**: frontend (Vite; doc: 5173)
   - **8690**: runtime (my-copilot-app/server.cloudflare.ts; doc: 8200), one CopilotRuntime per path prefix
-  - **8691**: the Cloudflare Worker (backend/, `wrangler dev`; doc: 8000): /agents/assistant (quickstart), /agents/showcase, /agents/interrupt, /health
-  - **8692**: wrangler dev's inspector (default 9229)
   - **8695**: the Vue quickstart's own server.ts (quickstart route only; doc: 8200)
+  - **8830**: the Cloudflare Worker (backend/, `wrangler dev`; doc: 8000): /agents/assistant (quickstart), /agents/showcase, /agents/interrupt, /health
+  - **8831**: wrangler dev's inspector (default 9229)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built from the openai-agents-python/vue reference; the agent backend is a Cloudflare Worker (`agents` + `@ag-ui/cloudflare-agents` + AI SDK) run by `wrangler dev` on workerd with a local Durable Object store: no Cloudflare account or key.
 - `backend/src/index.ts` is the Cloudflare quickstart's Worker; `backend/src/agent/` and `backend/shared-tools/` are the CopilotKit showcase's `integrations/cloudflare-agents/src/agent` and `shared/typescript/tools`, verbatim (the source the pages quote).
